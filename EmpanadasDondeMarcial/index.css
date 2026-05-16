@@ -1,0 +1,84 @@
+* 
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 
+{
+    text-align: center;
+    color: #f26522; 
+    margin-top: 40px;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+}
+
+body 
+{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+html, body 
+{
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.carta h2 
+{
+    margin-bottom: 20px;
+    color: #555;
+}
+
+#menuNavegacion 
+{
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    border: 2px solid #f26522;
+    border-radius: 8px;
+    background-color: white;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+footer 
+{
+    background-color: #f26522; 
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-weight: bold;
+    width: 100%;
+}
+
+#menuNavegacion:hover 
+{
+    background-color: #fff5f0; 
+    box-shadow: 0 4px 8px rgba(242, 101, 34, 0.2);
+}
+
+img 
+{
+    display: block;
+    margin: 20px auto;
+    max-width: 200px;
+    height: auto;
+    border-radius: 50%; 
+    border: 4px solid #f26522;
+}
+
+.carta 
+{
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}

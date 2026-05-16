@@ -1,0 +1,238 @@
+root 
+{
+    --naranja: #f26522;
+    --naranja-oscuro: #d9541d;
+    --gris-claro: #f5f5f5;
+    --gris-texto: #333;
+    --blanco: #ffffff;
+}
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body 
+{
+    height: 100%;
+}
+
+header 
+{
+    background-color: var(--naranja);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 
+{
+    color: white;
+}
+
+nav ul 
+{
+    list-style: none;
+    background-color: #333;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li 
+{
+    margin: 10px 15px;
+}
+
+nav ul li a 
+{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover 
+{
+    color: var(--naranja);
+}
+
+main 
+{
+    flex: 1;
+}
+
+section 
+{
+    background-color: var(--blanco);
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    border-top: 6px solid var(--naranja);
+}
+
+h1, h2, h3 
+{
+    color: var(--naranja);
+    margin-bottom: 10px;
+}
+
+section p 
+{
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+form div 
+{
+    margin-bottom: 15px;
+}
+
+label 
+{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select 
+{
+    width: 100%;
+    height: 40px;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+ul 
+{
+    list-style: none;
+    margin-top: 10px;
+}
+
+ul li 
+{
+    margin-bottom: 8px;
+}
+
+.botones 
+{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+button 
+{
+    width: 48%;
+    height: 40px;
+    background-color: var(--naranja);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover 
+{
+    background-color: var(--naranja-oscuro);
+}
+
+a 
+{
+    color: var(--naranja);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover 
+{
+    text-decoration: underline;
+}
+
+.carta 
+{
+    text-align: center;
+}
+
+.carta select 
+{
+    width: 100%;
+    height: 45px;
+    margin: 20px 0;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+#opciones ul 
+{
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+#opciones li 
+{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #fff7f2;
+    border-left: 6px solid var(--naranja);
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+footer 
+{
+    background-color: #f26522;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    margin-top: 30px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+@media (max-width: 600px) 
+{
+    section 
+    {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    nav ul 
+    {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .botones 
+    {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    button 
+    {
+        width: 100%;
+    }
+
+    #opciones li 
+    {
+        flex-direction: column;
+        gap: 5px;
+        text-align: left;
+    }
+}
